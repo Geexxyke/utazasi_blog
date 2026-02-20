@@ -1,0 +1,23 @@
+body {
+    background-color: #f4f1dea9;
+    color: rgb(40, 39, 38);
+}
+
+.hr {
+    color: #5a3b10;
+    border: 1px solid;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+p {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
